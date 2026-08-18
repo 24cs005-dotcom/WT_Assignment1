@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Supermarket Bill Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Supermarket Bill</h1>
+
+    <div class="product">
+
+        <h3>Product 1</h3>
+
+        <input
+            type="number"
+            id="q1"
+            placeholder="Quantity">
+
+        <input
+            type="number"
+            id="p1"
+            placeholder="Unit Price">
+
+    </div>
+
+    <div class="product">
+
+        <h3>Product 2</h3>
+
+        <input
+            type="number"
+            id="q2"
+            placeholder="Quantity">
+
+        <input
+            type="number"
+            id="p2"
+            placeholder="Unit Price">
+
+    </div>
+
+    <div class="product">
+
+        <h3>Product 3</h3>
+
+        <input
+            type="number"
+            id="q3"
+            placeholder="Quantity">
+
+        <input
+            type="number"
+            id="p3"
+            placeholder="Unit Price">
+
+    </div>
+
+    <button onclick="calculateBill()">
+        Calculate Bill
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

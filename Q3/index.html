@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Style Hub - Fashion Store</title>
+
+    <style>
+
+        /* =========================
+           RESET
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        header {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            letter-spacing: 6px;
+            text-shadow: 3px 3px 6px #777;
+            animation: titleAnimation 2s ease;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+
+        /* =========================
+           NAVIGATION
+        ========================= */
+
+        nav {
+            background-color: #e91e63;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 20px;
+            padding: 8px 12px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: white;
+            color: #e91e63;
+        }
+
+
+        /* =========================
+           HOME / HERO SECTION
+        ========================= */
+
+        .hero {
+            min-height: 500px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+            padding: 50px 20px;
+
+            background:
+                linear-gradient(
+                    rgba(255, 255, 255, 0.75),
+                    rgba(255, 255, 255, 0.75)
+                ),
+                linear-gradient(
+                    120deg,
+                    #fce4ec,
+                    #e3f2fd
+                );
+
+            border-bottom: 5px solid #e91e63;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+            color: #222;
+            margin-bottom: 15px;
+
+            animation: slideFromLeft 1.5s ease;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 25px;
+
+            animation: fadeIn 2s ease;
+        }
+
+
+        /* =========================
+           BUTTONS
+        ========================= */
+
+        .btn {
+            display: inline-block;
+
+            padding: 13px 30px;
+
+            background-color: #e91e63;
+            color: white;
+
+            border: none;
+            border-radius: 25px;
+
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ad1457;
+            transform: scale(1.08);
+        }
+
+
+        /* =========================
+           SECTION TITLE
+        ========================= */
+
+        .section-title {
+            text-align: center;
+            padding: 50px 20px 20px;
+        }
+
+        .section-title h2 {
+            font-size: 35px;
+            color: #e91e63;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .section-title p {
+            margin-top: 10px;
+            color: #666;
+            font-size: 17px;
+        }
+
+
+        /* =========================
+           PRODUCT GRID
+        ========================= */
+
+        .products {
+            width: 90%;
+            max-width: 1200px;
+
+            margin: 30px auto 60px;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 25px;
+        }
+
+
+        /* =========================
+           PRODUCT CARD
+        ========================= */
+
+        .card {
+            background-color: white;
+
+            border: 2px solid #eee;
+            border-radius: 15px;
+
+            padding: 20px;
+
+            text-align: center;
+
+            box-shadow:
+                0 5px 15px rgba(0, 0, 0, 0.12);
+
+            transition:
+                transform 0.3s,
+                box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-12px);
+
+            box-shadow:
+                0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+
+        /* =========================
+           PRODUCT IMAGE
+        ========================= */
+
+        .product-img {
+            height: 150px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 80px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #fce4ec,
+                    #e3f2fd
+                );
+
+            border-radius: 10px;
+
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            color: #e91e63;
+            font-size: 21px;
+            font-weight: bold;
+
+            margin-bottom: 15px;
+        }
+
+
+        /* =========================
+           CATEGORY SECTIONS
+        ========================= */
+
+        .category-section {
+            padding: 20px 0 40px;
+
+            background-color: #fff;
+        }
+
+        .category-section:nth-child(even) {
+            background-color: #fdf3f7;
+        }
+
+
+        /* =========================
+           SPECIAL OFFER
+        ========================= */
+
+        .offer {
+            width: 90%;
+            max-width: 1100px;
+
+            margin: 30px auto 60px;
+
+            padding: 40px;
+
+            text-align: center;
+
+            background:
+                linear-gradient(
+                    120deg,
+                    #e91e63,
+                    #ad1457
+                );
+
+            color: white;
+
+            border-radius: 15px;
+
+            box-shadow:
+                0 8px 20px rgba(0, 0, 0, 0.2);
+
+            animation: pulse 3s infinite;
+        }
+
+        .offer h2 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .offer p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .offer .btn {
+            background-color: white;
+            color: #e91e63;
+        }
+
+        .offer .btn:hover {
+            background-color: #fce4ec;
+        }
+
+
+        /* =========================
+           CONTACT SECTION
+        ========================= */
+
+        .contact-section {
+            background-color: #f5f5f5;
+
+            padding: 60px 20px;
+        }
+
+        .contact-box {
+            width: 90%;
+            max-width: 600px;
+
+            margin: auto;
+
+            background-color: white;
+
+            padding: 30px;
+
+            border-radius: 15px;
+
+            box-shadow:
+                0 5px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .contact-box h2 {
+            text-align: center;
+
+            color: #e91e63;
+
+            margin-bottom: 25px;
+        }
+
+        .contact-box label {
+            display: block;
+
+            margin-top: 15px;
+
+            font-weight: bold;
+        }
+
+        .contact-box input,
+        .contact-box textarea {
+            width: 100%;
+
+            padding: 12px;
+
+            margin-top: 7px;
+
+            border: 1px solid #ccc;
+
+            border-radius: 7px;
+
+            font-size: 15px;
+        }
+
+        .contact-box textarea {
+            height: 120px;
+
+            resize: vertical;
+        }
+
+        .contact-box button {
+            width: 100%;
+
+            margin-top: 20px;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background-color: #222;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 25px;
+
+            margin-top: 0;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+
+        /* =========================
+           ANIMATIONS
+        ========================= */
+
+        @keyframes slideFromLeft {
+
+            from {
+                transform: translateX(-150px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+
+        }
+
+
+        @keyframes fadeIn {
+
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+
+        }
+
+
+        @keyframes titleAnimation {
+
+            from {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+
+        }
+
+
+        @keyframes pulse {
+
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.02);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+
+        }
+
+
+        /* =========================
+           RESPONSIVE DESIGN
+        ========================= */
+
+        @media (max-width: 1000px) {
+
+            .products {
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+        }
+
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 30px;
+            }
+
+            nav {
+                flex-direction: column;
+            }
+
+            nav a {
+                margin: 5px;
+                width: 100%;
+                text-align: center;
+            }
+
+            .hero h2 {
+                font-size: 35px;
+            }
+
+            .products {
+                grid-template-columns: 1fr;
+                width: 90%;
+            }
+
+            .offer {
+                padding: 25px;
+            }
+
+            .offer h2 {
+                font-size: 27px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header>
+
+        <h1>STYLE HUB</h1>
+
+        <p>
+            Your Fashion, Your Style
+        </p>
+
+    </header>
+
+
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+
+    <nav>
+
+        <a href="#home">
+            Home
+        </a>
+
+        <a href="#men">
+            Men
+        </a>
+
+        <a href="#women">
+            Women
+        </a>
+
+        <a href="#kids">
+            Kids
+        </a>
+
+        <a href="#products">
+            Shop
+        </a>
+
+        <a href="#contact">
+            Contact
+        </a>
+
+    </nav>
+
+
+    <!-- =========================
+         HOME
+    ========================== -->
+
+    <section class="hero" id="home">
+
+        <h2>
+            New Fashion Collection
+        </h2>
+
+        <p>
+            Discover the latest fashion trends
+            at amazing prices.
+        </p>
+
+        <a
+            href="#products"
+            class="btn"
+        >
+            Shop Now
+        </a>
+
+    </section>
+
+
+    <!-- =========================
+         OFFER
+    ========================== -->
+
+    <section class="offer">
+
+        <h2>
+            🔥 Mega Fashion Sale
+        </h2>
+
+        <p>
+            Get up to 50% OFF on selected products!
+        </p>
+
+        <a
+            href="#products"
+            class="btn"
+        >
+            Explore Deals
+        </a>
+
+    </section>
+
+
+    <!-- =========================
+         MEN SECTION
+    ========================== -->
+
+    <section
+        class="category-section"
+        id="men"
+    >
+
+        <div class="section-title">
+
+            <h2>
+                Men's Wear
+            </h2>
+
+            <p>
+                Explore the latest collection
+                for men.
+            </p>
+
+        </div>
+
+
+        <div class="products">
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👕
+                </div>
+
+                <h3>
+                    Casual T-Shirt
+                </h3>
+
+                <p class="price">
+                    ₹799
+                </p>
+
+                <a
+                    href="#products"
+                    class="btn"
+                >
+                    Buy Now
+                </a>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👔
+                </div>
+
+                <h3>
+                    Formal Shirt
+                </h3>
+
+                <p class="price">
+                    ₹1199
+                </p>
+
+                <a
+                    href="#products"
+                    class="btn"
+                >
+                    Buy Now
+                </a>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👖
+                </div>
+
+                <h3>
+                    Denim Jeans
+                </h3>
+
+                <p class="price">
+                    ₹1499
+                </p>
+
+                <a
+                    href="#products"
+                    class="btn"
+                >
+                    Buy Now
+                </a>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    🧥
+                </div>
+
+                <h3>
+                    Men's Jacket
+                </h3>
+
+                <p class="price">
+                    ₹1999
+                </p>
+
+                <a
+                    href="#products"
+                    class="btn"
+                >
+                    Buy Now
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         WOMEN SECTION
+    ========================== -->
+
+    <section
+        class="category-section"
+        id="women"
+    >
+
+        <div class="section-title">
+
+            <h2>
+                Women's Wear
+            </h2>
+
+            <p>
+                Discover beautiful and trendy
+                women's fashion.
+            </p>
+
+        </div>
+
+
+        <div class="products">
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👗
+                </div>
+
+                <h3>
+                    Summer Dress
+                </h3>
+
+                <p class="price">
+                    ₹1299
+                </p>
+
+                <a
+                    href="#products"
+                    class="btn"
+                >
+                    Buy Now
+                </a>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👚
+                </div>
+
+                <h3>
+                    Casual Top
+                </h3>
+
+                <p class="price">
+                    ₹899
+                </p>
+
+                <a
+                    href="#products"
+                    class="btn"
+                >
+                    Buy Now
+                </a>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👜
+                </div>
+
+                <h3>
+                    Hand Bag
+                </h3>
+
+                <p class="price">
+                    ₹999
+                </p>
+
+                <a
+                    href="#products"
+                    class="btn"
+                >
+                    Buy Now
+                </a>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👠
+                </div>
+
+                <h3>
+                    Fashion Heels
+                </h3>
+
+                <p class="price">
+                    ₹1499
+                </p>
+
+                <a
+                    href="#products"
+                    class="btn"
+                >
+                    Buy Now
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         KIDS SECTION
+    ========================== -->
+
+    <section
+        class="category-section"
+        id="kids"
+    >
+
+        <div class="section-title">
+
+            <h2>
+                Kids Wear
+            </h2>
+
+            <p>
+                Cute and comfortable fashion
+                for kids.
+            </p>
+
+        </div>
+
+
+        <div class="products">
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👕
+                </div>
+
+                <h3>
+                    Kids T-Shirt
+                </h3>
+
+                <p class="price">
+                    ₹499
+                </p>
+
+                <a
+                    href="#products"
+                    class="btn"
+                >
+                    Buy Now
+                </a>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👗
+                </div>
+
+                <h3>
+                    Kids Dress
+                </h3>
+
+                <p class="price">
+                    ₹799
+                </p>
+
+                <a
+                    href="#products"
+                    class="btn"
+                >
+                    Buy Now
+                </a>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👟
+                </div>
+
+                <h3>
+                    Kids Shoes
+                </h3>
+
+                <p class="price">
+                    ₹699
+                </p>
+
+                <a
+                    href="#products"
+                    class="btn"
+                >
+                    Buy Now
+                </a>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    🎒
+                </div>
+
+                <h3>
+                    Kids Backpack
+                </h3>
+
+                <p class="price">
+                    ₹599
+                </p>
+
+                <a
+                    href="#products"
+                    class="btn"
+                >
+                    Buy Now
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ALL PRODUCTS
+    ========================== -->
+
+    <section
+        class="category-section"
+        id="products"
+    >
+
+        <div class="section-title">
+
+            <h2>
+                All Products
+            </h2>
+
+            <p>
+                Choose your favourite
+                fashion products.
+            </p>
+
+        </div>
+
+
+        <div class="products">
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👕
+                </div>
+
+                <h3>
+                    Men's T-Shirt
+                </h3>
+
+                <p class="price">
+                    ₹799
+                </p>
+
+                <button
+                    class="btn"
+                    onclick="alert('Product added to cart!')"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👔
+                </div>
+
+                <h3>
+                    Formal Shirt
+                </h3>
+
+                <p class="price">
+                    ₹1199
+                </p>
+
+                <button
+                    class="btn"
+                    onclick="alert('Product added to cart!')"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👗
+                </div>
+
+                <h3>
+                    Women's Dress
+                </h3>
+
+                <p class="price">
+                    ₹1299
+                </p>
+
+                <button
+                    class="btn"
+                    onclick="alert('Product added to cart!')"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👟
+                </div>
+
+                <h3>
+                    Fashion Shoes
+                </h3>
+
+                <p class="price">
+                    ₹1599
+                </p>
+
+                <button
+                    class="btn"
+                    onclick="alert('Product added to cart!')"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👜
+                </div>
+
+                <h3>
+                    Hand Bag
+                </h3>
+
+                <p class="price">
+                    ₹999
+                </p>
+
+                <button
+                    class="btn"
+                    onclick="alert('Product added to cart!')"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    🎒
+                </div>
+
+                <h3>
+                    Kids Backpack
+                </h3>
+
+                <p class="price">
+                    ₹599
+                </p>
+
+                <button
+                    class="btn"
+                    onclick="alert('Product added to cart!')"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    🧥
+                </div>
+
+                <h3>
+                    Winter Jacket
+                </h3>
+
+                <p class="price">
+                    ₹1999
+                </p>
+
+                <button
+                    class="btn"
+                    onclick="alert('Product added to cart!')"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="product-img">
+                    👠
+                </div>
+
+                <h3>
+                    Fashion Heels
+                </h3>
+
+                <p class="price">
+                    ₹1499
+                </p>
+
+                <button
+                    class="btn"
+                    onclick="alert('Product added to cart!')"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACT
+    ========================== -->
+
+    <section
+        class="contact-section"
+        id="contact"
+    >
+
+        <div class="contact-box">
+
+            <h2>
+                Contact Us
+            </h2>
+
+            <form
+                onsubmit="showMessage(event)"
+            >
+
+                <label>
+                    Name
+                </label>
+
+                <input
+                    type="text"
+                    placeholder="Enter your name"
+                    required
+                >
+
+
+                <label>
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+
+                <label>
+                    Message
+                </label>
+
+                <textarea
+                    placeholder="Enter your message"
+                    required
+                ></textarea>
+
+
+                <button
+                    type="submit"
+                    class="btn"
+                >
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <p>
+            © 2026 Style Hub | All Rights Reserved
+        </p>
+
+        <p>
+            Your Fashion, Your Style
+        </p>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script>
+
+        function showMessage(event) {
+
+            event.preventDefault();
+
+            alert(
+                "Thank you for contacting Style Hub!"
+            );
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>

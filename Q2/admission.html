@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Admission Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Student Admission Form</h1>
+
+    <form>
+
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter password">
+
+        <label>Date of Birth</label>
+        <input type="date">
+
+        <label>Mobile Number</label>
+        <input type="tel" placeholder="Enter mobile number">
+
+        <label>Gender</label>
+
+        <div class="radio">
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+        </div>
+
+        <label>Course</label>
+
+        <select>
+            <option>Select Course</option>
+            <option>CSE</option>
+            <option>AIML</option>
+            <option>ECE</option>
+            <option>EEE</option>
+        </select>
+
+        <label>Address</label>
+
+        <textarea placeholder="Enter your address"></textarea>
+
+        <label>Upload Photo</label>
+        <input type="file">
+
+        <label>Percentage</label>
+        <input type="number" min="0" max="100">
+
+        <h3>College Media</h3>
+
+        <img src="college.jpg" alt="College Image">
+
+        <audio controls>
+            <source src="college.mp3" type="audio/mpeg">
+        </audio>
+
+        <video controls>
+            <source src="college.mp4" type="video/mp4">
+        </video>
+
+        <div class="buttons">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>
